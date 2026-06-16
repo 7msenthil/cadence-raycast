@@ -1,0 +1,50 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "cadence",
+  "title": "Cadence",
+  "description": "Menu bar focus timer and task quick-actions for Cadence",
+  "icon": "icon.png",
+  "author": "7msenthil",
+  "categories": ["Productivity"],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "menubar",
+      "title": "Cadence Timer",
+      "description": "Menu bar focus timer with pause/resume/stop",
+      "mode": "menu-bar",
+      "interval": "30s"
+    },
+    {
+      "name": "add-task",
+      "title": "Add Cadence Task",
+      "description": "Quickly add a new task to Cadence",
+      "mode": "view"
+    },
+    {
+      "name": "view-tasks",
+      "title": "View Cadence Tasks",
+      "description": "Browse, pin, and complete Cadence tasks",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.84.0",
+    "@raycast/utils": "^1.18.0",
+    "firebase": "^10.12.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "20.8.10",
+    "@types/react": "19.0.10",
+    "eslint": "^8.57.0",
+    "typescript": "^5.4.5"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "ray publish"
+  }
+}
